@@ -106,21 +106,24 @@ func _player_in_shoot_area() -> bool:
 func _try_shoot():
 	if can_shoot:
 		randomize()
-		_shoot()
-		can_shoot = false
-		await get_tree().create_timer(fire_rate).timeout
-		can_shoot = true
+		if white_cow_health > 0:
+			_shoot()
+			can_shoot = false
+			await get_tree().create_timer(fire_rate).timeout
+			can_shoot = true
 
 func _shoot():
 	if not player:
 		return
-	
+		
 	var new_pellet = pellets.instantiate()
-	get_tree().current_scene.add_child(new_pellet)
-	new_pellet.global_transform.origin = pellets_spawn.global_transform.origin
-	var direction = (player.global_transform.origin - global_transform.origin)
-	new_pellet.direction.y = 0
-	new_pellet.direction = direction.normalized()
+	
+	if white_cow_health > 0:
+		get_tree().current_scene.add_child(new_pellet)
+		new_pellet.global_transform.origin = pellets_spawn.global_transform.origin
+		var direction = (player.global_transform.origin - global_transform.origin)
+		new_pellet.direction.y = 0
+		new_pellet.direction = direction.normalized()
 	if player:
 		var shot_direction = (player.global_transform.origin - pellets_spawn.global_transform.origin).normalized()
 		new_pellet.direction.x = randfn(shot_direction.x, 0.025)
@@ -150,6 +153,8 @@ func Hit(dmg: int) -> void:
 		print("Enemy Health:", white_cow_health)
 		if white_cow_health <= 0:
 			can_shoot = false
+			self.set_collision_mask_value(1, false)
+			_stop_moving()
 			Global.kills += 1
 			Global.distortion += distortion_add
 			animation_tree.set("parameters/conditions/Die", true)

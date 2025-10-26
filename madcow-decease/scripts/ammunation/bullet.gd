@@ -15,6 +15,7 @@ func _ready():
 
 func _physics_process(delta: float) -> void:
 	position += direction * speed * delta
+	look_at(global_position - direction * 10)
 	
 	travelled_distance += speed * delta
 	if travelled_distance > 10:

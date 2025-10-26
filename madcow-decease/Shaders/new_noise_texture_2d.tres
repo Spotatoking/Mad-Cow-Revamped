@@ -13,8 +13,8 @@ domain_warp_fractal_type = 2
 [resource]
 width = 256
 height = 256
-in_3d_space = true
-seamless = true
-seamless_blend_skirt = 0.2
-color_ramp = SubResource("Gradient_d01y5")
 noise = SubResource("FastNoiseLite_5yj8s")
+color_ramp = SubResource("Gradient_d01y5")
+seamless = true
+in_3d_space = true
+seamless_blend_skirt = 0.2

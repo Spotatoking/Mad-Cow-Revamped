@@ -1,6 +1,6 @@
 extends CharacterBody3D
 
-@export var baby_cow_health := 100
+@export var baby_cow_health := 100.0
 @export var move_speed: float = 5.0
 @export var rotation_speed: float = 3.0
 @export var fire_rate: float = 1
@@ -132,23 +132,13 @@ func _try_shoot():
 func _shoot():
 	if not player:
 		return
-	_fire_magnum_from_marker(magnum_spawn_1)
-	
-	await get_tree().create_timer(stagger_time).timeout
-	if player:
-		_fire_magnum_from_marker(magnum_spawn_2)
-	#var spawn_pos = use_first_gun if magnum_spawn_1 else magnum_spawn_2
-	#use_first_gun = !use_first_gun
-	#
-	#var new_magnum = magnum.instantiate()
-	#get_tree().current_scene.add_child(new_magnum)
-	#
-	#new_magnum.global_transform.origin = spawn_pos.global_transform.origin
-	#
-	#var shot_direction = (player.global_transform.origin - spawn_pos.global_transform.origin).normalized()
-	#new_magnum.direction.x = randfn(shot_direction.x, 0.02)
-	#new_magnum.direction.y = randfn(shot_direction.y, 0.02)
-	#new_magnum.direction.z = shot_direction.z
+		
+	if baby_cow_health > 0 :
+		_fire_magnum_from_marker(magnum_spawn_1)
+		
+		await get_tree().create_timer(stagger_time).timeout
+		if player:
+			_fire_magnum_from_marker(magnum_spawn_2)
 	
 
 func _fire_magnum_from_marker(spawn_pos: Node3D) -> void:
@@ -162,7 +152,7 @@ func _fire_magnum_from_marker(spawn_pos: Node3D) -> void:
 	new_magnum.direction.y = randfn(shot_direction.y, 0.02)
 	new_magnum.direction.z = shot_direction.z
 
-func spawn_explode(position: Vector3):
+func spawn_explode(_position: Vector3):
 	if explosion:
 		var boom = explosion.instantiate()
 		boom.global_position = global_position

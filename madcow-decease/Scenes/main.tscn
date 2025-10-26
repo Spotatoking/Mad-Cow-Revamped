@@ -49,7 +49,7 @@ navigation_layers = 17
 [node name="Node3D" type="Node3D" parent="NavigationRegion3D"]
 
 [node name="Player" parent="." instance=ExtResource("3_sugp2")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -33.2939, 1.60383, -0.238947)
+transform = Transform3D(0.9999738, 0, -0.007243053, 0, 1, 0, 0.007243053, 0, 0.9999738, -34.89583, 1.60383, -5.832466)
 
 [node name="Collectible" parent="." instance=ExtResource("5_tbgi4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 2, -2)
@@ -119,7 +119,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 1, -7)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -44.5, 1, -0.5)
 
 [node name="baby_cow2" parent="." instance=ExtResource("11_trceg")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.33033, 0.5, 37.5064)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.33033, 0.5, -4.7744865)
 
 [node name="BlackCow6" parent="." instance=ExtResource("11_eb6dy")]
 transform = Transform3D(1, 0, -8.9407e-08, 0, 1, 0, 8.9407e-08, 0, 1, -41.5, 3.5, -13.344)

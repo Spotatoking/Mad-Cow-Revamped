@@ -53,8 +53,8 @@ noise = SubResource("FastNoiseLite_b3khk")
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_s32vs"]
 
 [sub_resource type="NoiseTexture2D" id="NoiseTexture2D_plyyp"]
-seamless = true
 noise = SubResource("FastNoiseLite_s32vs")
+seamless = true
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_lrwh7"]
 shader = ExtResource("2_b3khk")
@@ -192,7 +192,7 @@ grow_vertical = 2
 environment = SubResource("Environment_4kw8u")
 
 [node name="Player" parent="." groups=["player"] instance=ExtResource("1_acvfb")]
-transform = Transform3D(1, 0, 1.06581e-14, 0, 1, 0, -1.06581e-14, 0, 1, -20.8841, 2.09307, 44.9679)
+transform = Transform3D(1, 0, 1.06581e-14, 0, 1, 0, -1.06581e-14, 0, 1, -20.589212, 2.09307, 45.90925)
 collision_layer = 2684354561
 
 [node name="WORLD_BUILDING" type="Node3D" parent="."]
@@ -4502,13 +4502,13 @@ shadow_enabled = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0849116, 0.268287, 0)
 
 [node name="Spawnbox" type="Area3D" parent="Progression boxes"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.6946, 2.11977, 38.1829)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.6946, 2.11977, 42.41188)
 collision_layer = 0
 collision_mask = 536870912
 script = ExtResource("33_wqo3g")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Progression boxes/Spawnbox"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.732422, 4.22331)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7324221, 0.041381836)
 shape = SubResource("BoxShape3D_g7txx")
 
 [node name="spawnpoint" type="Marker3D" parent="Progression boxes/Spawnbox"]
@@ -4536,7 +4536,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29, -0.454596, 0.374973)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.512, -0.454596, 2.49622)
 
 [node name="spawnpoint9" type="Marker3D" parent="Progression boxes/Spawnbox"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26, -0.454596, 3.37497)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26, -0.45459604, 3.6851845)
 
 [node name="spawnpoint10" type="Marker3D" parent="Progression boxes/Spawnbox"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26, -0.454596, 1.37497)

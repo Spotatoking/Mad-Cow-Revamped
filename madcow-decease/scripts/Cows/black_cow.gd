@@ -114,24 +114,26 @@ func _player_in_shoot_area() -> bool:
 func _try_shoot():
 	if can_shoot and not dead:
 		randomize()
-		_shoot()
-		can_shoot = false
-		await get_tree().create_timer(fire_rate).timeout
-		can_shoot = true
+		if black_cow_health > 0:
+			_shoot()
+			can_shoot = false
+			await get_tree().create_timer(fire_rate).timeout
+			can_shoot = true
 
 func _shoot():
 	
 	if not player:
 		return
 	
-	for r in ray_container.get_children():
-		r.target_position.y = randf_range(spread, - spread)
-		r.target_position.z = randf_range(spread, - spread)
-		if r.is_colliding():
-			if r.get_collider().is_in_group("player_S"):
-				if r.get_collider().has_method("dmg"):
-					r.get_collider().dmg(b_dmg)
-					return true
+	if black_cow_health > 0:
+		for r in ray_container.get_children():
+			r.target_position.y = randf_range(spread, - spread)
+			r.target_position.z = randf_range(spread, - spread)
+			if r.is_colliding():
+				if r.get_collider().is_in_group("player_S"):
+					if r.get_collider().has_method("dmg"):
+						r.get_collider().dmg(b_dmg)
+						return true
 
 func spawn_explode(position: Vector3):
 	if explosion:
@@ -172,9 +174,10 @@ func Hit(dmg) -> void:
 		hit_effect()
 		print("Enemy Health:", black_cow_health)
 		if black_cow_health <= 0:
+			self.set_collision_mask_value(1, false)
 			animation_tree.set("parameters/conditions/Die", true)
 			can_shoot = false
-			
+			_stop_moving()
 			dead = true
 			Global.kills += 1
 			Global.distortion += distortion_add

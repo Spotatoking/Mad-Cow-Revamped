@@ -28,7 +28,7 @@ var spawned = false
 
 var cow_scenes = [black_cow_scene, white_cow_scene, patched_cow_scene, baby_cow_scene]
 
-func _on_body_entered(body: Node3D) -> void:
+func _on_body_entered(_body: Node3D) -> void:
 	if spawned:
 		return 
 	spawned=true

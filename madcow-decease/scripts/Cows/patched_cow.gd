@@ -97,21 +97,25 @@ func _player_in_shoot_area() -> bool:
 
 func _try_shoot():
 	if can_shoot:
-		_shoot()
-		can_shoot = false
-		await get_tree().create_timer(fire_rate).timeout
-		can_shoot = true
+		if patched_cow_health > 0:
+			_shoot()
+			can_shoot = false
+			await get_tree().create_timer(fire_rate).timeout
+			can_shoot = true
 
 func _shoot():
 	if not player:
 		return
 	
-	var new_bullet = bullet.instantiate()
-	get_tree().current_scene.add_child(new_bullet)
-	new_bullet.global_transform.origin = bullet_spawn.global_transform.origin
-	if player:
-		var shot_direction = (player.global_transform.origin - bullet_spawn.global_transform.origin).normalized()
-		new_bullet.direction = shot_direction
+	if patched_cow_health > 0:
+		var new_bullet = bullet.instantiate()
+		get_tree().current_scene.add_child(new_bullet)
+		new_bullet.global_transform.origin = bullet_spawn.global_transform.origin
+		if player:
+			var shot_direction = (player.global_transform.origin - bullet_spawn.global_transform.origin).normalized()
+			new_bullet.direction = shot_direction
+	
+	
 
 
 func spawn_explode(position: Vector3):
@@ -136,6 +140,10 @@ func Hit(dmg: int) -> void:
 		patched_cow_health -= dmg
 		print("Enemy Health:", patched_cow_health)
 		if patched_cow_health <= 0:
+			self.set_collision_mask_value(1, false)
+			can_shoot = false
+			
+			_stop_moving()
 			Global.kills += 1
 			Global.distortion += distortion_add
 			animation_tree.set("parameters/conditions/Die", true)

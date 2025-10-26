@@ -207,7 +207,6 @@ point_count = 3
 [sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_nwxbe"]
 xfade_time = 5.0
 xfade_curve = SubResource("Curve_m2t1e")
-switch_mode = 2
 advance_mode = 2
 
 [sub_resource type="Curve" id="Curve_2b52u"]
@@ -233,17 +232,17 @@ advance_mode = 2
 [sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_ph0cy"]
 states/End/position = Vector2(1069.33, 176)
 states/PC_Death/node = SubResource("AnimationNodeAnimation_iijg3")
-states/PC_Death/position = Vector2(607.333, 288.667)
+states/PC_Death/position = Vector2(677.333, 331.667)
 states/PC_Idle/node = SubResource("AnimationNodeAnimation_p05iv")
-states/PC_Idle/position = Vector2(295.333, 289.111)
+states/PC_Idle/position = Vector2(239.33301, 299.111)
 states/PC_Shoot/node = SubResource("AnimationNodeAnimation_nwxbe")
-states/PC_Shoot/position = Vector2(464.667, 190)
+states/PC_Shoot/position = Vector2(531.667, 247)
 states/PC_Spawn/node = SubResource("AnimationNodeAnimation_0i4oy")
 states/PC_Spawn/position = Vector2(311.333, 98)
 states/PC_Walk/node = SubResource("AnimationNodeAnimation_qgj2s")
 states/PC_Walk/position = Vector2(620.667, 115.333)
 transitions = ["Start", "PC_Spawn", SubResource("AnimationNodeStateMachineTransition_tjrst"), "PC_Idle", "PC_Shoot", SubResource("AnimationNodeStateMachineTransition_m2t1e"), "PC_Walk", "PC_Shoot", SubResource("AnimationNodeStateMachineTransition_2b52u"), "PC_Walk", "PC_Death", SubResource("AnimationNodeStateMachineTransition_uobfb"), "PC_Idle", "PC_Death", SubResource("AnimationNodeStateMachineTransition_qj6gx"), "PC_Shoot", "PC_Death", SubResource("AnimationNodeStateMachineTransition_07ock"), "PC_Shoot", "PC_Walk", SubResource("AnimationNodeStateMachineTransition_wwpya"), "PC_Shoot", "PC_Idle", SubResource("AnimationNodeStateMachineTransition_y33jk"), "PC_Spawn", "PC_Shoot", SubResource("AnimationNodeStateMachineTransition_nwxbe"), "PC_Spawn", "PC_Idle", SubResource("AnimationNodeStateMachineTransition_0i4oy"), "PC_Spawn", "PC_Walk", SubResource("AnimationNodeStateMachineTransition_qgj2s")]
-graph_offset = Vector2(142, -44)
+graph_offset = Vector2(-121, 43)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hsi1t"]
 albedo_texture = ExtResource("4_banjt")
@@ -275,35 +274,35 @@ explosion = ExtResource("4_ni8w7")
 transform = Transform3D(1.3, 0, 0, 0, 1.3, 0, 0, 0, 1.3, 0, 0, 0)
 
 [node name="Skeleton3D" parent="Patched Cow Animations/PC_Rig" index="0"]
-bones/0/position = Vector3(0, -0.318585, -0.0174027)
-bones/0/rotation = Quaternion(0, 0, -0.00849211, 0.999964)
-bones/2/rotation = Quaternion(0.010092, -0.00191586, 0.00134003, 0.999946)
-bones/4/position = Vector3(-0.198274, 0.301824, 0.00034025)
-bones/4/rotation = Quaternion(-0.0159092, 0.0653574, 0.938714, 0.338071)
-bones/5/rotation = Quaternion(0.0457049, 0.027375, -0.0113793, 0.998515)
-bones/6/position = Vector3(0.198274, 0.301824, 0.00034025)
-bones/6/rotation = Quaternion(-0.0141097, -0.0599559, -0.939074, 0.338152)
-bones/7/rotation = Quaternion(0.012429, -0.00192508, 0.0106384, 0.999864)
-bones/8/position = Vector3(-0.00371747, 0.250538, 0.0457265)
-bones/8/rotation = Quaternion(0.0480635, 0.734242, 0.304592, -0.604815)
-bones/10/position = Vector3(1.17453e-08, -0.318585, -0.0174027)
-bones/10/rotation = Quaternion(0.615585, -0.347929, -0.615585, -0.347929)
-bones/11/rotation = Quaternion(-0.438834, 0.054183, 0.12735, 0.887846)
-bones/12/rotation = Quaternion(-0.0762622, -0.00275373, -0.465405, 0.881802)
-bones/13/position = Vector3(-0.151438, -0.636433, -0.0756763)
-bones/13/rotation = Quaternion(0.536692, -0.426371, -0.502375, 0.527057)
-bones/14/position = Vector3(-1.17453e-08, -0.318585, -0.0174027)
-bones/14/rotation = Quaternion(0.615585, 0.347929, 0.615585, -0.347929)
-bones/15/rotation = Quaternion(-0.394439, -0.13383, -0.279327, 0.865149)
-bones/16/rotation = Quaternion(-0.115412, 0.00347919, 0.698893, 0.705845)
-bones/17/position = Vector3(0.151624, -0.590286, -0.0582323)
-bones/17/rotation = Quaternion(0.536692, 0.426371, 0.502375, 0.527057)
+bones/0/position = Vector3(0.0018310355, -0.36670467, -0.016616829)
+bones/0/rotation = Quaternion(0, 8.282517e-11, -0.00045216645, 0.9999999)
+bones/2/rotation = Quaternion(0.009636273, -0.0018293441, 0.0012795235, 0.9999511)
+bones/4/position = Vector3(-0.201853, 0.30431876, -0.00718339)
+bones/4/rotation = Quaternion(-0.021768216, 0.058249738, 0.9488176, 0.30964205)
+bones/5/rotation = Quaternion(-0.029145736, -0.030207234, -0.009463846, 0.99907386)
+bones/6/position = Vector3(0.20431666, 0.30038068, -0.00688754)
+bones/6/rotation = Quaternion(-0.0138246855, -0.09641457, -0.94218665, 0.32062027)
+bones/7/rotation = Quaternion(0.14393623, -0.08003596, 0.013979852, 0.98624605)
+bones/8/position = Vector3(-0.011687676, 0.29125845, 0.027669005)
+bones/8/rotation = Quaternion(-0.0065770615, 0.7204651, 0.26658005, -0.6401733)
+bones/10/position = Vector3(0.0018310449, -0.36670467, -0.01661683)
+bones/10/rotation = Quaternion(0.6155852, -0.34792933, -0.61558527, -0.3479293)
+bones/11/rotation = Quaternion(-0.33406618, 0.271008, 0.46949244, 0.7710586)
+bones/12/rotation = Quaternion(-0.12542693, 0.009704298, -0.5473687, 0.82738227)
+bones/13/position = Vector3(-0.14872892, -0.64193004, 0.09137375)
+bones/13/rotation = Quaternion(0.5366912, -0.42637125, -0.50237435, 0.5270581)
+bones/14/position = Vector3(0.0018310269, -0.36670467, -0.01661683)
+bones/14/rotation = Quaternion(0.6155852, 0.34792933, 0.61558527, -0.3479293)
+bones/15/rotation = Quaternion(-0.43294576, -0.030111277, -0.10059566, 0.8952831)
+bones/16/rotation = Quaternion(-0.09719729, 0.009273238, 0.63613725, 0.76537323)
+bones/17/position = Vector3(0.15148051, -0.62832123, -0.12142688)
+bones/17/rotation = Quaternion(0.5366912, 0.42637125, 0.50237435, 0.5270581)
 
 [node name="PC_Hat" parent="Patched Cow Animations/PC_Rig/Skeleton3D" index="0"]
-transform = Transform3D(0.333752, 0.00476046, -0.00094996, -0.00478738, 0.333687, -0.00460929, 0.00128794, 0.00673512, 0.229036, 0.0299617, 0.809916, -0.081422)
+transform = Transform3D(0.33378613, -0.00056410814, -0.00083645026, 0.0005405178, 0.33372638, -0.0044151437, 0.0012294003, 0.0064310944, 0.22904007, 0.013678735, 0.76207185, -0.08098903)
 
 [node name="PC_Pistol" parent="Patched Cow Animations/PC_Rig/Skeleton3D" index="1"]
-transform = Transform3D(-0.013913, -0.00308107, 0.00120978, -0.0032656, 0.0119226, -0.00719123, 0.000540716, -0.00727221, -0.0123024, 0.523083, -0.163235, 0.126758)
+transform = Transform3D(-0.013385109, -0.003915144, 0.003168176, -0.0048863175, 0.007914901, -0.010863018, 0.0012204829, -0.011249578, -0.008745539, 0.54917824, -0.1740615, 0.2433691)
 
 [node name="PC_Mesh2" type="MeshInstance3D" parent="Patched Cow Animations/PC_Rig/Skeleton3D" index="3"]
 transform = Transform3D(1.01, 0, 0, 0, 1.01, 0, 0, 0, 1.01, 0, 0, 0)

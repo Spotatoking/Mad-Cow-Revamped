@@ -1,4 +1,4 @@
-[gd_scene load_steps=43 format=4 uid="uid://c83lc7sg4k1h2"]
+[gd_scene load_steps=44 format=4 uid="uid://c83lc7sg4k1h2"]
 
 [ext_resource type="Script" uid="uid://eyegf8evfbgx" path="res://scripts/Cows/black_cow.gd" id="1_0xvba"]
 [ext_resource type="PackedScene" uid="uid://vovuedqbpxd6" path="res://Scenes/horns_pickup.tscn" id="2_0xvba"]
@@ -227,20 +227,26 @@ xfade_curve = SubResource("Curve_mhdf0")
 switch_mode = 2
 advance_mode = 2
 
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_xcucy"]
+xfade_time = 0.1
+xfade_curve = SubResource("Curve_vyby2")
+advance_mode = 2
+advance_condition = &"Die"
+
 [sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_2epqx"]
 states/BC_Death/node = SubResource("AnimationNodeAnimation_ewbqh")
 states/BC_Death/position = Vector2(957, 369)
 states/BC_Idle/node = SubResource("AnimationNodeAnimation_xcucy")
-states/BC_Idle/position = Vector2(454.667, 278.333)
+states/BC_Idle/position = Vector2(243, 282.333)
 states/BC_Shoot/node = SubResource("AnimationNodeAnimation_bs1gp")
-states/BC_Shoot/position = Vector2(872.667, 114.889)
+states/BC_Shoot/position = Vector2(862.667, 92.889)
 states/BC_Spawn/node = SubResource("AnimationNodeAnimation_1uqym")
 states/BC_Spawn/position = Vector2(372, 99.3333)
 states/BC_Walk/node = SubResource("AnimationNodeAnimation_6x0bs")
-states/BC_Walk/position = Vector2(726.667, 244.667)
+states/BC_Walk/position = Vector2(805.667, 243.66699)
 states/End/position = Vector2(1306.67, 99.3333)
-transitions = ["Start", "BC_Spawn", SubResource("AnimationNodeStateMachineTransition_2es4o"), "BC_Walk", "BC_Shoot", SubResource("AnimationNodeStateMachineTransition_1uqym"), "BC_Shoot", "BC_Walk", SubResource("AnimationNodeStateMachineTransition_ewbqh"), "BC_Idle", "BC_Walk", SubResource("AnimationNodeStateMachineTransition_ia8wd"), "BC_Walk", "BC_Idle", SubResource("AnimationNodeStateMachineTransition_qk2n4"), "BC_Shoot", "BC_Death", SubResource("AnimationNodeStateMachineTransition_tn7fh"), "BC_Walk", "BC_Death", SubResource("AnimationNodeStateMachineTransition_ew2tw"), "BC_Idle", "BC_Death", SubResource("AnimationNodeStateMachineTransition_cco3x"), "BC_Spawn", "BC_Idle", SubResource("AnimationNodeStateMachineTransition_pachw"), "BC_Spawn", "BC_Walk", SubResource("AnimationNodeStateMachineTransition_7h2px"), "BC_Spawn", "BC_Shoot", SubResource("AnimationNodeStateMachineTransition_5qy7l")]
-graph_offset = Vector2(-172, 49)
+transitions = ["Start", "BC_Spawn", SubResource("AnimationNodeStateMachineTransition_2es4o"), "BC_Walk", "BC_Shoot", SubResource("AnimationNodeStateMachineTransition_1uqym"), "BC_Shoot", "BC_Walk", SubResource("AnimationNodeStateMachineTransition_ewbqh"), "BC_Idle", "BC_Walk", SubResource("AnimationNodeStateMachineTransition_ia8wd"), "BC_Walk", "BC_Idle", SubResource("AnimationNodeStateMachineTransition_qk2n4"), "BC_Shoot", "BC_Death", SubResource("AnimationNodeStateMachineTransition_tn7fh"), "BC_Walk", "BC_Death", SubResource("AnimationNodeStateMachineTransition_ew2tw"), "BC_Idle", "BC_Death", SubResource("AnimationNodeStateMachineTransition_cco3x"), "BC_Spawn", "BC_Idle", SubResource("AnimationNodeStateMachineTransition_pachw"), "BC_Spawn", "BC_Walk", SubResource("AnimationNodeStateMachineTransition_7h2px"), "BC_Spawn", "BC_Shoot", SubResource("AnimationNodeStateMachineTransition_5qy7l"), "BC_Spawn", "BC_Death", SubResource("AnimationNodeStateMachineTransition_xcucy")]
+graph_offset = Vector2(7, 53)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ktv6b"]
 albedo_color = Color(0.288518, 0.288518, 0.288518, 1)
@@ -271,30 +277,31 @@ explosion = ExtResource("3_adx45")
 transform = Transform3D(1.3, 0, 0, 0, 1.3, 0, 0, 0, 1.3, 0, 0, 0)
 
 [node name="Skeleton3D" parent="Black Cow Animations/BC_Rig" index="0"]
-bones/2/rotation = Quaternion(-1.71343e-08, -1.67193e-10, -0.0100934, 0.999949)
-bones/3/position = Vector3(-0.234136, 0.326651, -0.0751192)
-bones/3/rotation = Quaternion(-0.0850739, 0.121866, 0.948698, 0.279075)
-bones/4/rotation = Quaternion(0.173006, 0.1301, 0.0784697, 0.973132)
-bones/5/position = Vector3(0.226397, 0.26421, -0.0467173)
-bones/5/rotation = Quaternion(0.230233, -0.266879, -0.872121, 0.339371)
-bones/6/rotation = Quaternion(0.474753, -0.15376, 0.023467, 0.866266)
-bones/7/position = Vector3(0.275784, 0.462368, 0.369349)
-bones/7/rotation = Quaternion(0.689137, -0.0479212, 0.0947876, 0.716805)
-bones/9/position = Vector3(3.21593e-23, -0.320738, 4.21107e-16)
-bones/9/rotation = Quaternion(0.615585, -0.347929, -0.615585, -0.347929)
-bones/10/rotation = Quaternion(-0.470337, 0.0164021, 0.0483539, 0.881008)
-bones/11/rotation = Quaternion(-0.017389, 0.00246236, -0.0966926, 0.995159)
-bones/12/position = Vector3(-0.151622, -0.676891, -0.00143698)
-bones/12/rotation = Quaternion(0.536692, -0.426371, -0.502375, 0.527057)
-bones/13/position = Vector3(-3.21593e-23, -0.320738, 4.21107e-16)
-bones/13/rotation = Quaternion(0.615585, 0.347929, 0.615585, -0.347929)
-bones/14/rotation = Quaternion(-0.470337, -0.0164021, -0.0483539, 0.881008)
-bones/15/rotation = Quaternion(-0.017389, -0.00246236, 0.0966926, 0.995159)
-bones/16/position = Vector3(0.151622, -0.676891, -0.00143698)
-bones/16/rotation = Quaternion(0.536692, 0.426371, 0.502375, 0.527057)
+bones/0/rotation = Quaternion(-0.01901601, -0.0033613285, 0.003067315, 0.99980885)
+bones/2/rotation = Quaternion(-1.7134344e-08, -1.6719327e-10, -0.010093434, 0.99994916)
+bones/3/position = Vector3(-0.23403803, 0.32594377, -0.074439384)
+bones/3/rotation = Quaternion(-0.084931254, 0.124441646, 0.9488746, 0.27737716)
+bones/4/rotation = Quaternion(0.17908806, 0.1323152, 0.08151422, 0.9714812)
+bones/5/position = Vector3(0.22639655, 0.2642097, -0.046717305)
+bones/5/rotation = Quaternion(0.23023322, -0.26687908, -0.87212145, 0.3393708)
+bones/6/rotation = Quaternion(0.47523022, -0.1538104, 0.025811644, 0.86592865)
+bones/7/position = Vector3(0.27579066, 0.46273327, 0.36927658)
+bones/7/rotation = Quaternion(0.6875968, -0.04715516, 0.09506078, 0.718297)
+bones/9/position = Vector3(3.215927e-23, -0.32073796, 4.2110672e-16)
+bones/9/rotation = Quaternion(0.6155852, -0.34792933, -0.61558527, -0.3479293)
+bones/10/rotation = Quaternion(-0.4703372, 0.016402103, 0.04835391, 0.8810084)
+bones/11/rotation = Quaternion(-0.017389031, 0.0024623573, -0.096692614, 0.9951594)
+bones/12/position = Vector3(-0.15162155, -0.67689085, -0.0014369796)
+bones/12/rotation = Quaternion(0.53669184, -0.42637122, -0.5023746, 0.5270572)
+bones/13/position = Vector3(-3.215927e-23, -0.32073796, 4.2110672e-16)
+bones/13/rotation = Quaternion(0.6155852, 0.34792933, 0.61558527, -0.3479293)
+bones/14/rotation = Quaternion(-0.4703372, -0.016402103, -0.04835391, 0.8810084)
+bones/15/rotation = Quaternion(-0.017389031, -0.0024623573, 0.096692614, 0.9951594)
+bones/16/position = Vector3(0.15162155, -0.67689085, -0.0014369796)
+bones/16/rotation = Quaternion(0.53669184, 0.42637122, 0.5023746, 0.5270572)
 
 [node name="BC_Shotgun" parent="Black Cow Animations/BC_Rig/Skeleton3D" index="0"]
-transform = Transform3D(0.0393655, -0.00811857, -0.00087742, -0.000628443, 0.00129503, -0.0401777, 0.00814163, 0.039354, 0.00114113, 0.241727, 0.109073, 0.547413)
+transform = Transform3D(0.039316896, -0.0083749695, -0.00060357945, 3.2423995e-06, 0.0029050938, -0.040098425, 0.00839669, 0.039214075, 0.0028417013, 0.23552634, 0.13219613, 0.532297)
 
 [node name="Scarf Cow Mesh2" type="MeshInstance3D" parent="Black Cow Animations/BC_Rig/Skeleton3D" index="3"]
 transform = Transform3D(1.01, 0, 0, 0, 1.01, 0, 0, 0, 1.01, 0, 0, 0)

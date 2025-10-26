@@ -252,8 +252,9 @@ states/BBY_Spawn/node = SubResource("AnimationNodeAnimation_tkaww")
 states/BBY_Spawn/position = Vector2(486.667, 134)
 states/BBY_Walk/node = SubResource("AnimationNodeAnimation_lcdd4")
 states/BBY_Walk/position = Vector2(774.667, 252.667)
-states/End/position = Vector2(1876, 120)
+states/End/position = Vector2(1527, 190.33301)
 transitions = ["Start", "BBY_Spawn", SubResource("AnimationNodeStateMachineTransition_vkx7n"), "BBY_Shoot", "BBY_Walk", SubResource("AnimationNodeStateMachineTransition_fwnry"), "BBY_Walk", "BBY_Death", SubResource("AnimationNodeStateMachineTransition_86kug"), "BBY_Idle", "BBY_Death", SubResource("AnimationNodeStateMachineTransition_x8eac"), "BBY_Idle", "BBY_Walk", SubResource("AnimationNodeStateMachineTransition_dyw6g"), "BBY_Walk", "BBY_Idle", SubResource("AnimationNodeStateMachineTransition_kij4m"), "BBY_Shoot", "BBY_Death", SubResource("AnimationNodeStateMachineTransition_tkaww"), "BBY_Walk", "BBY_Shoot", SubResource("AnimationNodeStateMachineTransition_lcdd4"), "BBY_Spawn", "BBY_Idle", SubResource("AnimationNodeStateMachineTransition_d6mkg"), "BBY_Spawn", "BBY_Walk", SubResource("AnimationNodeStateMachineTransition_pisn0"), "BBY_Spawn", "BBY_Shoot", SubResource("AnimationNodeStateMachineTransition_ro76p")]
+graph_offset = Vector2(624, 90)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_18obc"]
 albedo_color = Color(0.721569, 0.133333, 0.560784, 1)
@@ -285,7 +286,6 @@ radius = 30.0
 collision_layer = 2147483650
 collision_mask = 39
 script = ExtResource("1_ty27g")
-baby_cow_health = 50
 move_speed = 2.0
 fire_rate = 3.0
 distortion_add = 5.0
@@ -296,39 +296,6 @@ explosion = ExtResource("3_ye5jj")
 
 [node name="BBY_Rig" parent="Baby Cow Animations" index="0"]
 transform = Transform3D(0.842, 0, 0, 0, 0.842, 0, 0, 0, 0.842, 0, 0.564771, 0)
-
-[node name="Skeleton3D" parent="Baby Cow Animations/BBY_Rig" index="0"]
-bones/0/position = Vector3(0.0183593, -0.326684, 4.5965e-17)
-bones/0/rotation = Quaternion(-0.00444624, 0.00115921, 0.00078399, 0.999989)
-bones/2/rotation = Quaternion(-1.75107e-05, 0.000229942, 0.00125275, 0.999999)
-bones/3/position = Vector3(-0.240779, 0.30917, -0.0752836)
-bones/3/rotation = Quaternion(-0.0799708, 0.125088, 0.938106, 0.312915)
-bones/4/rotation = Quaternion(0.546781, 0.161423, 0.114115, 0.813604)
-bones/5/position = Vector3(-0.0225702, 0.257605, 0.0199486)
-bones/5/rotation = Quaternion(0.13607, -0.771963, 0.045825, 0.61924)
-bones/7/position = Vector3(0.259417, 0.28705, -0.0714598)
-bones/7/rotation = Quaternion(0.111266, -0.224701, -0.893523, 0.372488)
-bones/8/rotation = Quaternion(0.525293, -0.167439, 0.0439603, 0.833126)
-bones/9/position = Vector3(-0.0160022, 0.299628, 0.0141051)
-bones/9/rotation = Quaternion(-0.0128999, 0.794012, 0.181959, -0.579887)
-bones/11/position = Vector3(0.0183593, -0.326684, -3.57975e-09)
-bones/11/rotation = Quaternion(0.615585, -0.347929, -0.615585, -0.347929)
-bones/12/rotation = Quaternion(-0.463398, 0.0471276, 0.106295, 0.878489)
-bones/13/rotation = Quaternion(-0.0636341, 0.00314874, -0.346096, 0.936033)
-bones/14/position = Vector3(-0.123175, -0.664708, -0.037885)
-bones/14/rotation = Quaternion(0.536692, -0.426371, -0.502375, 0.527057)
-bones/15/position = Vector3(0.0183593, -0.326684, -2.54657e-09)
-bones/15/rotation = Quaternion(0.615585, 0.347929, 0.615585, -0.347929)
-bones/16/rotation = Quaternion(-0.457955, -0.0946036, -0.181692, 0.865052)
-bones/17/rotation = Quaternion(-0.0941257, -0.0072853, 0.449238, 0.88841)
-bones/18/position = Vector3(0.150082, -0.653491, -0.0220102)
-bones/18/rotation = Quaternion(0.536692, 0.426371, 0.502375, 0.527057)
-
-[node name="PC_Pistol_002" parent="Baby Cow Animations/BBY_Rig/Skeleton3D" index="0"]
-transform = Transform3D(-0.021412, -0.000598507, -0.00291536, 0.00297138, -0.00309953, -0.0211871, 0.000168583, -0.0213861, 0.00315228, -0.398692, 0.271389, 0.472019)
-
-[node name="PC_Pistol_001" parent="Baby Cow Animations/BBY_Rig/Skeleton3D" index="1"]
-transform = Transform3D(-0.0207322, 0.00188422, 0.00582739, -0.00608288, -0.00394299, -0.0203662, -0.000712238, -0.0211715, 0.00431163, 0.395673, 0.361238, 0.534079)
 
 [node name="PC_Mesh_002" type="MeshInstance3D" parent="Baby Cow Animations/BBY_Rig/Skeleton3D" index="3"]
 transform = Transform3D(1.01, 0, 0, 0, 1.01, 0, 0, 0, 1.01, 0, 0, 0)
