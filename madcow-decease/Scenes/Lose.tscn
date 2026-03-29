@@ -1,9 +1,10 @@
-[gd_scene load_steps=9 format=3 uid="uid://b7gl0ish6r0x2"]
+[gd_scene load_steps=10 format=3 uid="uid://b7gl0ish6r0x2"]
 
 [ext_resource type="Texture2D" uid="uid://hhlwygtvd4na" path="res://Assets/2D_assets/SS.png" id="1_eyyj0"]
 [ext_resource type="Texture2D" uid="uid://1s7q8akw6tmd" path="res://Assets/2D_assets/buttons/Try_again.png" id="2_eyyj0"]
 [ext_resource type="Texture2D" uid="uid://bndpij5nag37t" path="res://Assets/2D_assets/buttons/Try_again_2.png" id="3_q1fwl"]
 [ext_resource type="Script" uid="uid://b7l7ub6nacpw" path="res://play_b.gd" id="4_sedng"]
+[ext_resource type="PackedScene" uid="uid://bc08njqevnkou" path="res://Scenes/Entry_scene.tscn" id="5_5tbt8"]
 [ext_resource type="Texture2D" uid="uid://b8gtroqtnvntm" path="res://Assets/2D_assets/buttons/play (2).png" id="5_8uext"]
 [ext_resource type="Texture2D" uid="uid://6aqc4vif42fl" path="res://Assets/2D_assets/buttons/play (3).png" id="6_mr4a1"]
 [ext_resource type="Script" uid="uid://dhf18xvyd744w" path="res://quit_b.gd" id="7_svqsr"]
@@ -25,6 +26,7 @@ scale = Vector2(0.448311, 0.448311)
 texture_normal = ExtResource("2_eyyj0")
 texture_pressed = ExtResource("3_q1fwl")
 script = ExtResource("4_sedng")
+Start_Scene = ExtResource("5_5tbt8")
 
 [node name="Quit_button" type="TextureButton" parent="."]
 offset_left = 79.6116

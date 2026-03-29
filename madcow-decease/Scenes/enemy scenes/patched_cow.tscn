@@ -1,11 +1,9 @@
-[gd_scene load_steps=45 format=4 uid="uid://cm6b48v2wj16p"]
+[gd_scene load_steps=42 format=4 uid="uid://cm6b48v2wj16p"]
 
 [ext_resource type="Script" uid="uid://bwjequ2curw2r" path="res://scripts/Cows/patched_cow.gd" id="1_2wi0g"]
 [ext_resource type="PackedScene" uid="uid://blqrfe60ybpeh" path="res://Scenes/ammunation/bullet.tscn" id="2_ni8w7"]
 [ext_resource type="PackedScene" uid="uid://dp4rs15jtdxjj" path="res://Scenes/ammunation/Revolver_Pickup.tscn" id="3_2wi0g"]
-[ext_resource type="Texture2D" uid="uid://hog6m1vad8ey" path="res://Assets/cow/source/textures/cow.jpg" id="4_banjt"]
 [ext_resource type="PackedScene" uid="uid://ckm3flyyegfs1" path="res://Scenes/enemy scenes/explosion.tscn" id="4_ni8w7"]
-[ext_resource type="ArrayMesh" uid="uid://ctktsgsigtcdf" path="res://Assets/cow/source/cow.obj" id="5_16xvs"]
 [ext_resource type="PackedScene" uid="uid://caowma3mxfw7q" path="res://Assets/Patched Cow Animations.glb" id="5_iijg3"]
 [ext_resource type="Shader" uid="uid://clag20avmhd2y" path="res://Shaders/glow.gdshader" id="6_nwxbe"]
 [ext_resource type="Texture2D" uid="uid://fwfg588j6ojg" path="res://Assets/Patched Cow Animations_Guns.png" id="7_0i4oy"]
@@ -237,16 +235,13 @@ states/PC_Death/position = Vector2(607.333, 288.667)
 states/PC_Idle/node = SubResource("AnimationNodeAnimation_p05iv")
 states/PC_Idle/position = Vector2(295.333, 289.111)
 states/PC_Shoot/node = SubResource("AnimationNodeAnimation_nwxbe")
-states/PC_Shoot/position = Vector2(464.667, 190)
+states/PC_Shoot/position = Vector2(464.667, 189)
 states/PC_Spawn/node = SubResource("AnimationNodeAnimation_0i4oy")
 states/PC_Spawn/position = Vector2(311.333, 98)
 states/PC_Walk/node = SubResource("AnimationNodeAnimation_qgj2s")
 states/PC_Walk/position = Vector2(620.667, 115.333)
 transitions = ["Start", "PC_Spawn", SubResource("AnimationNodeStateMachineTransition_tjrst"), "PC_Idle", "PC_Shoot", SubResource("AnimationNodeStateMachineTransition_m2t1e"), "PC_Walk", "PC_Shoot", SubResource("AnimationNodeStateMachineTransition_2b52u"), "PC_Walk", "PC_Death", SubResource("AnimationNodeStateMachineTransition_uobfb"), "PC_Idle", "PC_Death", SubResource("AnimationNodeStateMachineTransition_qj6gx"), "PC_Shoot", "PC_Death", SubResource("AnimationNodeStateMachineTransition_07ock"), "PC_Shoot", "PC_Walk", SubResource("AnimationNodeStateMachineTransition_wwpya"), "PC_Shoot", "PC_Idle", SubResource("AnimationNodeStateMachineTransition_y33jk"), "PC_Spawn", "PC_Shoot", SubResource("AnimationNodeStateMachineTransition_nwxbe"), "PC_Spawn", "PC_Idle", SubResource("AnimationNodeStateMachineTransition_0i4oy"), "PC_Spawn", "PC_Walk", SubResource("AnimationNodeStateMachineTransition_qgj2s")]
-graph_offset = Vector2(142, -44)
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hsi1t"]
-albedo_texture = ExtResource("4_banjt")
+graph_offset = Vector2(-90, 69)
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_2wi0g"]
 radius = 2.0
@@ -275,35 +270,32 @@ explosion = ExtResource("4_ni8w7")
 transform = Transform3D(1.3, 0, 0, 0, 1.3, 0, 0, 0, 1.3, 0, 0, 0)
 
 [node name="Skeleton3D" parent="Patched Cow Animations/PC_Rig" index="0"]
-bones/0/position = Vector3(0, -0.318585, -0.0174027)
-bones/0/rotation = Quaternion(0, 0, -0.00849211, 0.999964)
-bones/2/rotation = Quaternion(0.010092, -0.00191586, 0.00134003, 0.999946)
-bones/4/position = Vector3(-0.198274, 0.301824, 0.00034025)
-bones/4/rotation = Quaternion(-0.0159092, 0.0653574, 0.938714, 0.338071)
-bones/5/rotation = Quaternion(0.0457049, 0.027375, -0.0113793, 0.998515)
-bones/6/position = Vector3(0.198274, 0.301824, 0.00034025)
-bones/6/rotation = Quaternion(-0.0141097, -0.0599559, -0.939074, 0.338152)
-bones/7/rotation = Quaternion(0.012429, -0.00192508, 0.0106384, 0.999864)
-bones/8/position = Vector3(-0.00371747, 0.250538, 0.0457265)
-bones/8/rotation = Quaternion(0.0480635, 0.734242, 0.304592, -0.604815)
-bones/10/position = Vector3(1.17453e-08, -0.318585, -0.0174027)
-bones/10/rotation = Quaternion(0.615585, -0.347929, -0.615585, -0.347929)
-bones/11/rotation = Quaternion(-0.438834, 0.054183, 0.12735, 0.887846)
-bones/12/rotation = Quaternion(-0.0762622, -0.00275373, -0.465405, 0.881802)
-bones/13/position = Vector3(-0.151438, -0.636433, -0.0756763)
-bones/13/rotation = Quaternion(0.536692, -0.426371, -0.502375, 0.527057)
-bones/14/position = Vector3(-1.17453e-08, -0.318585, -0.0174027)
-bones/14/rotation = Quaternion(0.615585, 0.347929, 0.615585, -0.347929)
-bones/15/rotation = Quaternion(-0.394439, -0.13383, -0.279327, 0.865149)
-bones/16/rotation = Quaternion(-0.115412, 0.00347919, 0.698893, 0.705845)
-bones/17/position = Vector3(0.151624, -0.590286, -0.0582323)
-bones/17/rotation = Quaternion(0.536692, 0.426371, 0.502375, 0.527057)
+bones/4/position = Vector3(-0.23611805, 0.32818812, -0.07939226)
+bones/4/rotation = Quaternion(-0.045694772, 0.380726, 0.8985802, 0.2133387)
+bones/5/rotation = Quaternion(0.442566, 0.124024875, 0.079243414, 0.8845754)
+bones/6/position = Vector3(0.26216856, 0.28654695, -0.07626396)
+bones/6/rotation = Quaternion(0.11801092, -0.23313005, -0.8991678, 0.35102877)
+bones/7/rotation = Quaternion(0.5014315, -0.15274714, 0.007974508, 0.85156983)
+bones/8/position = Vector3(0.19525708, 0.002005875, 0.22284931)
+bones/8/rotation = Quaternion(0.5370471, -0.04115221, 0.8407079, 0.055651486)
+bones/10/position = Vector3(3.3914405e-23, -0.32073796, 4.440892e-16)
+bones/10/rotation = Quaternion(0.6155852, -0.34792933, -0.61558527, -0.3479293)
+bones/11/rotation = Quaternion(-0.49980494, 0.025358833, 0.061322726, 0.86359227)
+bones/12/rotation = Quaternion(-0.05829634, 0.00958512, -0.2625811, 0.96309966)
+bones/13/position = Vector3(-0.12162251, -0.66404325, -0.03987421)
+bones/13/rotation = Quaternion(0.5366912, -0.42637125, -0.5023744, 0.5270581)
+bones/14/position = Vector3(-3.3914405e-23, -0.32073796, 4.440892e-16)
+bones/14/rotation = Quaternion(0.6155852, 0.34792933, 0.61558527, -0.3479293)
+bones/15/rotation = Quaternion(-0.43901175, -0.07705414, -0.16221969, 0.88035005)
+bones/16/rotation = Quaternion(-0.071053416, -0.0006388597, 0.4104087, 0.90912914)
+bones/17/position = Vector3(0.14999811, -0.65221393, -0.023133047)
+bones/17/rotation = Quaternion(0.5366912, 0.42637125, 0.5023744, 0.5270581)
 
 [node name="PC_Hat" parent="Patched Cow Animations/PC_Rig/Skeleton3D" index="0"]
-transform = Transform3D(0.333752, 0.00476046, -0.00094996, -0.00478738, 0.333687, -0.00460929, 0.00128794, 0.00673512, 0.229036, 0.0299617, 0.809916, -0.081422)
+transform = Transform3D(0.33378884, 2.1827876e-11, 6.654718e-11, -2.1827875e-11, 0.33378884, 2.161249e-10, -9.696309e-11, -3.1490632e-10, 0.22908415, 0.011561513, 0.80670774, -0.07182206)
 
 [node name="PC_Pistol" parent="Patched Cow Animations/PC_Rig/Skeleton3D" index="1"]
-transform = Transform3D(-0.013913, -0.00308107, 0.00120978, -0.0032656, 0.0119226, -0.00719123, 0.000540716, -0.00727221, -0.0123024, 0.523083, -0.163235, 0.126758)
+transform = Transform3D(0.014300264, 8.6315675e-05, -0.00014771783, -0.00015053002, 0.00047875717, -0.014292482, -8.131878e-05, 0.014293018, 0.00047963107, 0.12015924, 0.2205203, -0.06137576)
 
 [node name="PC_Mesh2" type="MeshInstance3D" parent="Patched Cow Animations/PC_Rig/Skeleton3D" index="3"]
 transform = Transform3D(1.01, 0, 0, 0, 1.01, 0, 0, 0, 1.01, 0, 0, 0)
@@ -320,15 +312,6 @@ parameters/conditions/Die = false
 parameters/conditions/Idle = false
 parameters/conditions/Shoot = false
 parameters/conditions/Walk = false
-
-[node name="PatchedCow" type="MeshInstance3D" parent="."]
-transform = Transform3D(-6.51926e-09, 0, 0.2, 0, 0.2, 0, -0.2, 0, -6.51926e-09, 22.25, -1, -0.5)
-visible = false
-material_override = SubResource("StandardMaterial3D_hsi1t")
-mesh = ExtResource("5_16xvs")
-
-[node name="BulletSpawn" type="Marker3D" parent="PatchedCow"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.1866, 6.31224, -108.472)
 
 [node name="CollisionShape3D4" type="CollisionShape3D" parent="."]
 transform = Transform3D(0.0142681, -0.00150755, 0.199485, -1.39698e-09, 0.199994, 0.00151149, -0.19949, -0.000107827, 0.0142678, 0.0541211, 0.15, 0.0127963)
@@ -349,6 +332,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 shape = SubResource("SphereShape3D_emkmn")
 
 [node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
+
+[node name="BulletSpawn" type="Marker3D" parent="."]
+transform = Transform3D(-5.5879354e-09, 0, 0.20000002, 0, 0.2, 0, -0.20000002, 0, -5.5879354e-09, 0.5555994, 0.26244807, 0.7373212)
 
 [connection signal="body_entered" from="DetectionArea" to="." method="_on_detection_area_body_entered"]
 [connection signal="body_exited" from="DetectionArea" to="." method="_on_detection_area_body_exited"]

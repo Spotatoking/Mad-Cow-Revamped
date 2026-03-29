@@ -1,0 +1,29 @@
+[gd_scene load_steps=6 format=3 uid="uid://y8tobwhbqs6e"]
+
+[ext_resource type="Texture2D" uid="uid://hhlwygtvd4na" path="res://Assets/2D_assets/SS.png" id="1_5kukc"]
+[ext_resource type="AudioStream" uid="uid://0eo2mqst0c0p" path="res://Movies/menu.wav" id="1_r1jqq"]
+[ext_resource type="PackedScene" uid="uid://dqjkrk2bot6hq" path="res://Scenes/Buttons/play_button.tscn" id="4_ihofj"]
+[ext_resource type="PackedScene" uid="uid://bqgklnauc1sh8" path="res://Scenes/Buttons/quit_button.tscn" id="5_xwboo"]
+[ext_resource type="Texture2D" uid="uid://bpomd7ajisisn" path="res://Assets/2D_assets/Frame 14.png" id="8_hv5cx"]
+
+[node name="Node2D" type="Node2D"]
+scale = Vector2(0.565244, 0.565244)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("1_r1jqq")
+autoplay = true
+
+[node name="Sprite2D3" type="Sprite2D" parent="."]
+scale = Vector2(1.76382, 1.76382)
+texture = ExtResource("1_5kukc")
+
+[node name="Frame14" type="Sprite2D" parent="."]
+position = Vector2(0, -343.215)
+scale = Vector2(0.415148, 0.415148)
+texture = ExtResource("8_hv5cx")
+
+[node name="Play_button" parent="." instance=ExtResource("4_ihofj")]
+
+[node name="Quit_button" parent="." instance=ExtResource("5_xwboo")]
+
+[node name="Camera2D" type="Camera2D" parent="."]

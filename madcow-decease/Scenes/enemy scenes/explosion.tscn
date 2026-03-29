@@ -1,7 +1,7 @@
 [gd_scene load_steps=9 format=3 uid="uid://ckm3flyyegfs1"]
 
 [ext_resource type="Script" uid="uid://d20b6uhiosysg" path="res://scripts/Cows/explosion.gd" id="1_8e54s"]
-[ext_resource type="PackedScene" uid="uid://bx52mewlkrmmr" path="res://Assets/explosion_clouds.tscn" id="2_aavph"]
+[ext_resource type="PackedScene" uid="uid://bx52mewlkrmmr" path="res://Scenes/Projectiles_to_be_loaded/explosion_clouds.tscn" id="2_aavph"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3rlhj"]
 transparency = 1

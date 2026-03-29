@@ -46,4 +46,3 @@ func _on_body_entered(body: Node3D) -> void:
 			cow.connect("on_death",level._on_death)
 		await get_tree().create_timer(0.4).timeout
 	
-	

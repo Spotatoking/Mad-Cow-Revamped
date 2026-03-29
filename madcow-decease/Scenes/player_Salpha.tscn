@@ -1161,9 +1161,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.841623, 0)
 
 [node name="Pause" parent="Head/Camera3D" instance=ExtResource("19_igk36")]
 
-[node name="W_Manager" type="Node3D" parent="Head/Camera3D" node_paths=PackedStringArray("muzzle_flash", "Melee_Hitbox")]
+[node name="W_Manager" type="Node3D" parent="Head/Camera3D" node_paths=PackedStringArray("muzzle_flash", "shotgun_sprite", "Melee_Hitbox")]
 script = ExtResource("20_sf1al")
 muzzle_flash = NodePath("rig/BulletPoint/Muzzle flash")
+shotgun_sprite = NodePath("../../../HUD_UI_Elements/Shotgun_sprite")
 Melee_Hitbox = NodePath("rig/HitBoxMelee")
 Powerup_Duration = 20
 _weapon_resources = Array[ExtResource("21_ehcfr")]([ExtResource("22_ogyug"), ExtResource("23_toixv"), ExtResource("24_h0oqq"), ExtResource("25_eo3r1")])

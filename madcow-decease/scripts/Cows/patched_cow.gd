@@ -9,7 +9,7 @@ extends CharacterBody3D
 @onready var detection_area = $DetectionArea
 @onready var shoot_area = $ShootArea
 @onready var nav_agent: NavigationAgent3D = $NavigationAgent3D
-@onready var bullet_spawn = $PatchedCow/BulletSpawn
+@onready var bullet_spawn = $BulletSpawn
 
 @export var bullet: PackedScene
 @export var revolver_scene: PackedScene

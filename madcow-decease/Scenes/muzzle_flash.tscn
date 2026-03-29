@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=3 uid="uid://d1bm4b3knjxly"]
+[gd_scene load_steps=11 format=3 uid="uid://ge388ys4fdti"]
 
 [ext_resource type="Shader" uid="uid://nkq08ws0uga0" path="res://Shaders/Simple_shader.tres" id="1_82s24"]
 [ext_resource type="Texture2D" uid="uid://dv8ajpaujfypg" path="res://Textures/T_flare81.png" id="2_5l440"]
@@ -45,21 +45,19 @@ color_ramp = SubResource("GradientTexture1D_p5pep")
 [node name="Muzzle flash" type="Node3D"]
 
 [node name="Muzzle Spark" type="GPUParticles3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.42877, 0)
 material_override = SubResource("ShaderMaterial_c8s3s")
-emitting = false
 amount = 1
-lifetime = 0.02
-one_shot = true
+lifetime = 0.1
 explosiveness = 0.5
 process_material = SubResource("ParticleProcessMaterial_va7ch")
 draw_pass_1 = SubResource("QuadMesh_benqe")
 
 [node name="Muzzle Spark 2" type="GPUParticles3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.42877, 0)
 material_override = SubResource("ShaderMaterial_c8s3s")
-emitting = false
 amount = 1
-lifetime = 0.02
-one_shot = true
+lifetime = 0.1
 explosiveness = 0.5
 process_material = SubResource("ParticleProcessMaterial_rxnk7")
 draw_pass_1 = SubResource("QuadMesh_benqe")
