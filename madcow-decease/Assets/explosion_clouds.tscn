@@ -1,10 +1,10 @@
-[gd_scene load_steps=11 format=3 uid="uid://3bop0m8gsw0i"]
+[gd_scene load_steps=11 format=3 uid="uid://bx52mewlkrmmr"]
 
-[ext_resource type="Shader" uid="uid://b0dcckfh0qw5l" path="res://Shaders/puff.tres" id="1_pllmj"]
+[ext_resource type="Shader" uid="uid://b0dcckfh0qw5l" path="res://Shaders/puff.tres" id="1_pwmhk"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ew3gn"]
 render_priority = 0
-shader = ExtResource("1_pllmj")
+shader = ExtResource("1_pwmhk")
 shader_parameter/Distance_fade = 0.3
 
 [sub_resource type="Curve" id="Curve_676dc"]

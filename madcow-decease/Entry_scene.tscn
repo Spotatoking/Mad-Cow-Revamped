@@ -1,13 +1,11 @@
-[gd_scene load_steps=5 format=3 uid="uid://bc08njqevnkou"]
+[gd_scene load_steps=4 format=3 uid="uid://bc08njqevnkou"]
 
 [ext_resource type="Script" uid="uid://bjpimhsiqt4dk" path="res://entry_scene.gd" id="1_2vth0"]
 [ext_resource type="VideoStream" uid="uid://eupm16bf8pg4" path="res://Movies/Entry_scene 1 .ogv" id="1_884k7"]
 [ext_resource type="AudioStream" uid="uid://bprtu3isu7pyq" path="res://Movies/credits.mp3" id="2_8mqry"]
-[ext_resource type="PackedScene" uid="uid://dwnt5kns4icot" path="res://Scenes/Basement.tscn" id="2_fl52y"]
 
 [node name="Node2D" type="Node2D"]
 script = ExtResource("1_2vth0")
-Basement_Scene = ExtResource("2_fl52y")
 
 [node name="Camera2D" type="Camera2D" parent="."]
 

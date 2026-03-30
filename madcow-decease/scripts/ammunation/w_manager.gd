@@ -5,7 +5,7 @@ class_name WeaponManager
 @onready var Bullet_Point = get_node("%BulletPoint")
 @onready var player: CharacterBody3D = $"../../.."
 @export var muzzle_flash: Node3D 
-@export var shotgun_sprite: Sprite2D
+@onready var shotgun_sprite: Sprite2D = $"../../../CanvasLayer/Shotgun_sprite"
 @onready var revolver_sprite: Sprite2D = $"../../../CanvasLayer/Revolver_Sprite"
 @onready var hornyahhh_sprite: Sprite2D = $"../../../CanvasLayer/Hornyahhh_Sprite"
 @onready var minigun_sprite: Sprite2D = $"../../../CanvasLayer/Minigun_sprite"
@@ -36,7 +36,44 @@ var Weapon_List = {}
 enum{NULL, HITSCAN, PROJECTILE}
 
 func _process(delta: float) -> void:
-	pass
+	_check_revolver()
+	_check_minigun()
+	_check_horns()
+	_check_shotgun()
+
+func _check_horns():
+	if not Weapon_Stack.find("Horns", 0):
+		Global.kills = 0
+		get_parent().get_parent().get_parent().add_to_group("Horns")
+		hornyahhh_sprite.visible =  true
+		lines_2.visible = true
+	else:
+		get_parent().get_parent().get_parent().remove_from_group("Horns")
+		hornyahhh_sprite.visible = false
+		lines_2.visible = false
+
+func _check_revolver():
+	if not Weapon_Stack.find("Revolver", 0):
+		Global.kills = 0
+		get_parent().get_parent().get_parent().add_to_group("Revolver")
+		revolver_sprite.visible = true
+	else:
+		get_parent().get_parent().get_parent().remove_from_group("Revolver")
+		revolver_sprite.visible = false
+func _check_minigun():
+	if not Weapon_Stack.find("minigun", 0):
+		Global.kills = 0
+		get_parent().get_parent().get_parent().add_to_group("minigun")
+		minigun_sprite.visible = true
+	else:
+		get_parent().get_parent().get_parent().remove_from_group("minigun")
+		minigun_sprite.visible = false
+
+func _check_shotgun():
+	if not Weapon_Stack.find("Shotgun", 0):
+		shotgun_sprite.visible = true
+	else:
+		shotgun_sprite.visible = false
 
 func _ready():
 	Initialize(Start_Weapons)

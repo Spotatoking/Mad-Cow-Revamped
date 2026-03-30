@@ -14,14 +14,14 @@ config_version=5
 
 config/name="MadCow-Decease"
 run/main_scene="uid://y8tobwhbqs6e"
-config/features=PackedStringArray("4.5", "Forward Plus")
+config/features=PackedStringArray("4.4", "Forward Plus")
 boot_splash/show_image=false
 config/icon="res://icon.svg"
 
 [autoload]
 
 Global="*res://scripts/GLOBAL.gd"
-SfXmanager="*res://Scenes/SFXmanager.tscn"
+SfXmanager="*res://scripts/SFXmanager.tscn"
 
 [display]
 

@@ -1,9 +1,8 @@
-[gd_scene load_steps=68 format=3 uid="uid://c6qqhoiccfc6n"]
+[gd_scene load_steps=67 format=3 uid="uid://c6qqhoiccfc6n"]
 
 [ext_resource type="Script" uid="uid://bia8jgms1aljh" path="res://scripts/Player_S.gd" id="1_gkn25"]
 [ext_resource type="Shader" uid="uid://djyjixatdea4p" path="res://Shaders/viewportchroma.gdshader" id="2_4lvae"]
 [ext_resource type="PackedScene" uid="uid://dsw7khefkfewe" path="res://Scenes/ammunation/revolver.tscn" id="2_aj78o"]
-[ext_resource type="PackedScene" uid="uid://b7gl0ish6r0x2" path="res://Scenes/Lose.tscn" id="2_etf5j"]
 [ext_resource type="Script" uid="uid://cpxtegv7jr144" path="res://scripts/ammunation/w_manager.gd" id="2_v7hu7"]
 [ext_resource type="Script" uid="uid://c2imv21vq2msg" path="res://scripts/ammunation/Weapon_resource.gd" id="3_jdn2x"]
 [ext_resource type="Shader" uid="uid://bq23rwj0uvuwc" path="res://Shaders/effect.gdshader" id="3_oi5cr"]
@@ -24,7 +23,7 @@
 [ext_resource type="Texture2D" uid="uid://bvhjcddgj8hjx" path="res://Assets/2D_assets/Group 8.png" id="10_64wii"]
 [ext_resource type="Texture2D" uid="uid://c38dipbddslwy" path="res://Assets/2D_assets/Group x.png" id="11_grc6c"]
 [ext_resource type="PackedScene" uid="uid://c3ljb4w20ye2r" path="res://Scenes/horns.tscn" id="12_d62hb"]
-[ext_resource type="PackedScene" uid="uid://e2exl0y7cdjw" path="res://Scenes/pause.tscn" id="13_2vmbr"]
+[ext_resource type="PackedScene" uid="uid://b473v72wgi3qf" path="res://Scenes/pause.tscn" id="13_2vmbr"]
 [ext_resource type="Texture2D" uid="uid://uqme3io6025s" path="res://Assets/2D_assets/Vector 9.png" id="14_ghpvc"]
 [ext_resource type="Texture2D" uid="uid://bsxftdimrpujb" path="res://Assets/2D_assets/Group 2.png" id="14_v2u6k"]
 [ext_resource type="Texture2D" uid="uid://bjtxviai2aby6" path="res://Assets/2D_assets/Vector 29.png" id="15_uafgl"]
@@ -853,7 +852,6 @@ size = Vector3(1.25, 1.25, 1.25)
 collision_layer = 2147483649
 collision_mask = 87
 script = ExtResource("1_gkn25")
-Death_Scene = ExtResource("2_etf5j")
 JUMP_VELOCITY = 5.0
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]

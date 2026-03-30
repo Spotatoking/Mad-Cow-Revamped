@@ -1,7 +1,0 @@
-[gd_scene load_steps=2 format=3 uid="uid://bkjr2hjc6hcjq"]
-
-[ext_resource type="Script" uid="uid://bh6m2ku5p5et5" path="res://scripts/Projectiles/Projectile.gd" id="1_3j2pb"]
-
-[node name="Projectile" type="Node3D" groups=["bullet_debug"]]
-script = ExtResource("1_3j2pb")
-metadata/_custom_type_script = "uid://bh6m2ku5p5et5"

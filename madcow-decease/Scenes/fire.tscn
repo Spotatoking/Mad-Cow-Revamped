@@ -1,10 +1,10 @@
-[gd_scene load_steps=21 format=3 uid="uid://diawfnl24lka5"]
+[gd_scene load_steps=21 format=3 uid="uid://bqr4diwtt12c8"]
 
-[ext_resource type="Shader" uid="uid://d3ixpwhb77mu4" path="res://Shaders/FireShader.tres" id="1_fww4q"]
+[ext_resource type="Shader" uid="uid://csyxm8lhof1pt" path="res://Shaders/FireShader.tres" id="1_fww4q"]
 [ext_resource type="Texture2D" uid="uid://dcdsgj8co30hd" path="res://Textures/Voronoi01.png" id="2_dxpe3"]
 [ext_resource type="Texture2D" uid="uid://b8jox18rkokfe" path="res://Textures/Flame01.png" id="3_0t5bo"]
 [ext_resource type="Texture2D" uid="uid://dcnvs7xi6qkfj" path="res://Textures/Flame02.png" id="4_re2dx"]
-[ext_resource type="Shader" uid="uid://lvcnf5j4kktg" path="res://Shaders/SimpleParticles.tres" id="5_jr5oi"]
+[ext_resource type="Shader" uid="uid://bxc8w35tpu346" path="res://Shaders/SimpleParticles.tres" id="5_jr5oi"]
 [ext_resource type="Texture2D" uid="uid://xo6ydxtjkrbl" path="res://Textures/Flare00.PNG" id="6_gbc8u"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_08o54"]
@@ -46,8 +46,8 @@ angle_max = 360.0
 gravity = Vector3(0, 5, 0)
 damping_min = 0.5
 damping_max = 1.0
-scale_min = 0.75
-scale_max = 1.5
+scale_min = 1.25
+scale_max = 2.0
 scale_curve = SubResource("CurveTexture_ciov8")
 color = Color(11.029, 1.839, 22.059, 0.941)
 
@@ -69,8 +69,8 @@ angle_max = 360.0
 gravity = Vector3(0, 5, 0)
 damping_min = 0.5
 damping_max = 1.0
-scale_min = 1.5
-scale_max = 2.5
+scale_min = 1.75
+scale_max = 3.0
 scale_curve = SubResource("CurveTexture_ciov8")
 color = Color(0, 0, 0, 1)
 color_ramp = SubResource("GradientTexture1D_benqe")
@@ -93,7 +93,6 @@ turbulence_noise_scale = 4.0
 [sub_resource type="QuadMesh" id="QuadMesh_rf8c5"]
 
 [node name="Fire" type="Node3D"]
-visible = false
 
 [node name="StaticFlame" type="GPUParticles3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.404311, 0)

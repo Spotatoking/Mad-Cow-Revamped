@@ -23,7 +23,7 @@ keep_scale = true
 
 [resource]
 code = "shader_type spatial;
-render_mode blend_mix, depth_draw_opaque, depth_test_default, cull_disabled, diffuse_lambert, specular_schlick_ggx, unshaded;
+render_mode blend_mix, depth_draw_opaque, cull_disabled, diffuse_lambert, specular_schlick_ggx, unshaded;
 
 uniform sampler2D HitTexture : source_color;
 
@@ -68,6 +68,7 @@ void fragment() {
 
 }
 "
+graph_offset = Vector2(-150.675, -135.454)
 modes/cull = 2
 flags/unshaded = true
 nodes/vertex/0/position = Vector2(700, 40)

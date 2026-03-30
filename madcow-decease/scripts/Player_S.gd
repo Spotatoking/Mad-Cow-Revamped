@@ -1,10 +1,6 @@
 extends CharacterBody3D
 class_name Player
 
-
-#hotfixes dont question it
-@export var Death_Scene : PackedScene
-
 @onready var head: Node3D = $Head
 @onready var main_cam: Camera3D = $Head/Camera3D
 @onready var animation_player: AnimationPlayer = $CanvasLayer2/AnimationPlayer
@@ -95,7 +91,7 @@ func _update_health_bottles() -> void:
 func die() -> void:
 	print("Player died")
 	Input.set_mouse_mode(Input.MOUSE_MODE_CONFINED)
-	get_tree().change_scene_to_packed(Death_Scene)
+	get_tree().change_scene_to_file("res://Lose.tscn")
 	# TODO: Respawn / game over logic
 
 # -- INPUT -----------------------------------------------------------
